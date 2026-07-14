@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk - Equilatera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Equilatera</h1>
+    <nav>
+      <ul>
+        <div class="search-wrapper">
+    <input type="text" id="home-search" placeholder="Cari" onkeyup="searchProducts()">
+    <span class="search-icon"></span> </div>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="produk.html">Produk</a></li>
+        <li><a href="kategori.html">Kategori</a></li>
+        <li><a href="cart.html">Keranjang</a></li>
+        <li><a href="#" id="nav-login" onclick="openLoginModal(event)">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+<div class="products" id="search-results"></div>
+
+  <!-- Main Content -->
+  <main>
+    <section id="featured-products">
+      <h2>Produk</h2>
+      <div class="products">
+        <!-- Produk 1 -->
+        <div class="product">
+          <img src="download (1).jpg" alt="Produk 1">
+          <h3>Adidas Casual Handball Spezial</h3>
+          <span>Rp1.700.000</span>
+          <button onclick="addToCart('Adidas Casual Handball Spezial','Rp1.700.000','download (1).jpg')">
+            Tambah ke Keranjang
+          </button>
+        </div>
+
+        <!-- Produk 2 -->
+        <div class="product">
+          <img src="Sepatu Sneakers Nike Field General.jpg" alt="Produk 2">
+          <h3>Nike Sneakers Field General</h3>
+          <span>Rp1.383.200</span>
+          <button onclick="addToCart('Nike Sneakers Field General','Rp1.383.200','Sepatu Sneakers Nike Field General.jpg')">
+            Tambah ke Keranjang
+          </button>
+        </div>
+
+        <!-- Produk 3 -->
+        <div class="product">
+          <img src="Sepatu-Sneaker-Speedcat-McLAREN-RACING-Unisex.avif" alt="Produk 3">
+          <h3>Puma Sneakers Speedcat OG Black</h3>
+          <span>Rp1.899.000</span>
+          <button onclick="addToCart('Puma Sneakers Speedcat OG Black','Rp1.899.000','Sepatu-Sneaker-Speedcat-McLAREN-RACING-Unisex.avif')">
+            Tambah ke Keranjang
+          </button>
+        </div>
+
+        <!-- Produk 4 -->
+        <div class="product">
+          <img src="NB new.jpg" alt="Produk 4">
+          <h3>New Balance Black Silver Metallic</h3>
+          <span>Rp1.499.000</span>
+          <button onclick="addToCart('New Balance Black Silver Metallic','Rp1.499.000','NB new.jpg')">
+            Tambah ke Keranjang
+          </button>
+        </div>
+
+        <!-- Produk 5 -->
+        <div class="product">
+          <img src="Adidas-Samba-OG-KITH-Classic-Program-White-Green1.webp" alt="Produk 5">
+          <h3>Adidas Samba OG KITH Classic</h3>
+          <span>Rp1.250.000</span>
+          <button onclick="addToCart('Adidas Samba OG KITH Classic','Rp1.250.000','Adidas-Samba-OG-KITH-Classic-Program-White-Green1.webp')">
+            Tambah ke Keranjang
+          </button>
+        </div>
+
+        <!-- Produk 6 -->
+        <div class="product">
+          <img src="Air-Force-1-Low-Tiffany-and-Co.-1837-1.webp" alt="Produk 6">
+          <h3>Nike Air Force 1</h3>
+          <span>Rp1.600.000</span>
+          <button onclick="addToCart('Nike Air Force 1','Rp1.600.000','Air-Force-1-Low-Tiffany-and-Co.-1837-1.webp')">
+            Tambah ke Keranjang
+          </button>
+        </div>
+
+        <!-- Produk 7 -->
+        <div class="product">
+          <img src="puma_puma_men_sportswear_suede_prm_sepatu.webp" alt="Produk 7">
+          <h3>Puma Unisex</h3>
+          <span>Rp1.200.000</span>
+          <button onclick="addToCart('Puma Unisex','Rp1.200.000','puma_puma_men_sportswear_suede_prm_sepatu.webp')">
+            Tambah ke Keranjang
+          </button>
+        </div>
+
+        <!-- Produk 8 -->
+        <div class="product">
+          <img src="New Balance 574.webp" alt="Produk 8">
+          <h3>New Balance 574</h3>
+          <span>Rp1.350.000</span>
+          <button onclick="addToCart('New Balance 574','Rp1.350.000','New Balance 574.webp')">
+            Tambah ke Keranjang
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="contact-info">
+      <p>Email: info@equilatera.com</p>
+      <p>Phone: 123-456-7890</p>
+    </div>
+    <p>&copy; 2026 Equilatera. All rights reserved.</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>

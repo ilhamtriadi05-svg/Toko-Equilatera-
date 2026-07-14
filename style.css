@@ -1,0 +1,785 @@
+/* --- Global Style Overrides --- */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+header {
+  background: #ffffff;
+  color: #000000;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+header nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+header nav ul li a {
+  color: #666;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+header nav ul li a:hover {
+  color: #000;
+}
+
+/* --- Hero Section Minimalis --- */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: #000000;
+  color: #fff;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-bottom: 30px;
+  font-weight: 300;
+}
+
+.shop-btn {
+  background: #fff;
+  color: #000;
+  padding: 12px 30px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-radius: 0px; /* Kotak tegas memberikan kesan lebih premium */
+  transition: background 0.3s;
+}
+
+.shop-btn:hover {
+  background: #e5e5e5;
+  color: #000;
+}
+
+/* --- Grid & Card Produk Rapi --- */
+#featured-products, #categories {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+#featured-products h2, #categories h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  text-align: left; /* Rata kiri terlihat lebih editorial/modern */
+  position: relative;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.product {
+  background: #fff;
+  border: none;
+  border-radius: 0px;
+  padding: 0px;
+  text-align: left; /* Text rata kiri agar rapi */
+  box-shadow: none;
+  transition: opacity 0.3s;
+}
+
+/* Memastikan frame foto seragam */
+.product img {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* Membuat semua foto otomatis persegi */
+  object-fit: contain; /* Memastikan sepatu tidak terpotong atau gepeng */
+  background: #f5f5f5; /* Latar belakang abu-abu terang netral untuk foto */
+  margin-bottom: 15px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.product h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 5px 0;
+  line-height: 1.4;
+}
+
+.product span {
+  display: block;
+  font-size: 0.95rem;
+  color: #666;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+/* Tombol Minimalis Modern */
+.product button, .btn-produk {
+  display: inline-block;
+  width: 100%;
+  background: #000;
+  color: #fff;
+  border: 1px solid #000;
+  padding: 12px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+}
+
+.product button:hover, .btn-produk:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* --- Footer --- */
+footer {
+  background: #1a1a1a;
+  color: #888;
+  text-align: left;
+  padding: 40px 20px;
+  margin-top: 80px;
+  font-size: 0.85rem;
+  border-top: 1px solid #333;
+}
+
+footer .contact-info {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+footer p {
+  margin: 0;
+}
+
+
+/* --- Grid Halaman Detail Kategori --- */
+.products {
+  display: grid;
+  /* Membuat grid otomatis turun ke bawah jika layar mengecil */
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px; /* Jarak antar kartu produk */
+  align-items: stretch; /* Memaksa semua kartu memiliki tinggi yang sama */
+}
+
+/* --- Kartu Produk (Product Card) --- */
+.product {
+  background: #ffffff;
+  border: 1px solid #e5e5e5; /* Border tipis abu-abu agar rapi */
+  padding: 20px;
+  text-align: center; /* Teks rata tengah agar simetris */
+  
+  /* Flexbox untuk memaksa konten di dalamnya tersusun vertikal dengan rapi */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* --- Pengaturan Gambar Sepatu --- */
+.product img {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* Memaksa area gambar menjadi kotak persegi sempurna */
+  object-fit: contain; /* Sepatu akan muat di dalam kotak tanpa terpotong/gepeng */
+  background-color: #fafafa; /* Latar belakang abu-abu sangat muda agar seragam */
+  padding: 15px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+
+/* --- Nama Produk --- */
+.product h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 5px 0;
+  min-height: 40px; /* Menjaga jarak space nama produk tetap sama meski teksnya pendek/panjang */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- Harga Produk --- */
+.product span {
+  display: block;
+  font-size: 0.95rem;
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+/* --- Tombol Beli / Tambah ke Keranjang --- */
+.product button {
+  width: 100%;
+  background: #000000;
+  color: #ffffff;
+  border: 1px solid #000000;
+  padding: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: auto; /* Mendorong tombol otomatis ke posisi paling bawah kartu */
+}
+
+.product button:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+
+/* --- Styling Tambahan Halaman Detail Kategori --- */
+#category-detail {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.category-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.category-header h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  color: #1a1a1a;
+}
+
+.category-header p {
+  font-size: 1rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+
+
+#loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* Animasi Putar Spinner */
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: #ffffff;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Background Hitam Transparan untuk Pop-Up Modal */
+#modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* Kotak Pop-Up Modal yang Rapi dan Elegan */
+.modal-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 0px; /* Dibuat kotak tegas biar senada dengan desain baru */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+  animation: popUp 0.3s ease-out;
+}
+
+.modal-box p {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* Tombol OK / Konfirmasi di dalam Pop-up */
+#modal-ok {
+  background: #000000;
+  color: #ffffff;
+  border: 1px solid #000000;
+  padding: 10px 30px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#modal-ok:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* Animasi Muncul Pop-Up */
+@keyframes popUp {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+
+
+.cart {
+  max-width: 800px; /* Membatasi lebar agar tetap fokus di tengah layar */
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center; /* Membuat judul dan total harga otomatis di tengah */
+}
+
+.cart h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+  color: #1a1a1a;
+}
+
+/* Mengatur daftar item produk di keranjang */
+#cart-items {
+  list-style: none;
+  padding: 0;
+  margin: 0 cubic-bezier(0.4, 0, 0.2, 1) auto 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Jarak antar baris produk */
+}
+
+/* Setiap baris produk di dalam keranjang */
+#cart-items li {
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  padding: 20px;
+  display: flex;
+  flex-direction: column; /* Mengubah susunan menjadi vertikal di tengah */
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 15px;
+}
+
+/* Jika ada gambar produk di dalam list keranjang */
+#cart-items li img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  background: #fafafa;
+  padding: 10px;
+  border: 1px solid #eee;
+}
+
+/* Mengatur teks info produk (Nama, Harga, Qty) */
+#cart-items li span {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1a1a1a;
+  line-height: 1.5;
+}
+
+/* Menghapus tombol hapus bawaan jika ada/agar rapi */
+#cart-items li button {
+  background: #00000000;
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 5px 15px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Teks Total Harga */
+#total {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-top: 30px;
+  margin-bottom: 25px;
+  color: #000000;
+  letter-spacing: 0.5px;
+}
+
+/* Tombol CHECKOUT Utama agar di Tengah & Sleek */
+.checkout-btn {
+  display: inline-block;
+  min-width: 250px; /* Membuat tombol memiliki ukuran minimal yang pas */
+  background: #000000;
+  color: #ffffff;
+  border: 1px solid #000000;
+  padding: 15px 40px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin: 0 auto; /* Memastikan posisi tombol berada tepat di tengah */
+}
+
+.checkout-btn:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* --- Penyesuaian Form Input Pembayaran Modal --- */
+.modal-box input, .modal-box select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #e5e5e5;
+  border-radius: 0px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+/* ==========================================================================
+   CSS UNTUK KOTAK SEARCH SEJAJAR DENGAN MENU HOME
+   ========================================================================== */
+
+/* Pastikan semua item di dalam header terdistribusi bersih (Logo kiri, Navigasi kanan) */
+header {
+  background: #ffffff;
+  color: #000000;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Memastikan menu list <ul> meluruskan semua item secara vertikal */
+header nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center; /* Membuat teks menu dan kotak search lurus sejajar */
+}
+
+/* Item list khusus pembungkus search */
+.search-item {
+  display: flex;
+  align-items: center;
+}
+
+/* Wrapper kotak search */
+.search-wrapper {
+  position: relative;
+  width: 180px; /* Ukuran lebar yang pas agar tidak terlalu memakan tempat di baris menu */
+  transition: width 0.3s ease;
+}
+
+/* Kotak Input Search */
+#home-search {
+  width: 100%;
+  padding: 8px 35px 8px 12px; /* Dibuat lebih tipis agar serasi dengan tinggi huruf menu */
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #1a1a1a;
+  background-color: #f5f5f5;
+  border: 1px solid #f5f5f5;
+  border-radius: 0px; /* Desain kotak tegas minimalis */
+  box-sizing: border-box;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+/* Efek melebarkan kotak sedikit saat diklik agar leluasa mengetik */
+#home-search:focus {
+  outline: none;
+  background-color: #ffffff;
+  border-color: #000000;
+  width: 150px; /* Kotak otomatis melebar sedikit secara halus */
+}
+
+/* Ikon Kaca Pembesar di Sisi Kanan Dalam Kotak */
+.search-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.85rem;
+  color: #888;
+  pointer-events: none;
+}
+
+#home-search:focus + .search-icon {
+  color: #000000;
+}
+
+
+/* ==========================================================================
+   6. MEDIA QUERIES (RESPONSIVE DESIGN UNTUK LAYAR HP / MOBILE)
+   ========================================================================== */
+
+/* Ketika lebar layar perangkat berukuran 768px atau lebih kecil (Ukuran HP & Tablet) */
+@media screen and (max-width: 768px) {
+  
+  /* Membuat susunan Header menumpuk secara vertikal agar tidak berdesakan */
+  header {
+    flex-direction: column;
+    padding: 15px 20px;
+    gap: 15px;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 1.3rem;
+  }
+
+  /* Membuat menu navigasi berjejer rapi di bawah logo */
+  header nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  header nav ul li a {
+    font-size: 0.85rem;
+  }
+
+  /* Memaksa ukuran lebar search bar memenuhi area layar HP agar mudah diklik */
+  .search-wrapper {
+    width: 100% !important;
+  }
+  
+  #home-search:focus {
+    width: 100% !important;
+  }
+
+  /* Mengubah kolom grid produk dari 3 atau 4 kolom menjadi maksimal 2 kolom saja di HP */
+  .products {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)) !important;
+    gap: 15px !important;
+  }
+
+  /* Menyesuaikan ukuran teks kartu produk di HP agar proporsional */
+  .product h3 {
+    font-size: 0.85rem !important;
+  }
+
+  .product span {
+    font-size: 0.8rem !important;
+    margin-bottom: 10px !important;
+  }
+
+  .product button, .btn-produk {
+    padding: 8px !important;
+    font-size: 0.75rem !important;
+  }
+
+  /* Penyesuaian layout Halaman Keranjang Belanja di HP */
+  #cart-container {
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  #cart-items li {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  
+  .checkout-btn {
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
+   PERBAIKAN KHUSUS HALAMAN KATEGORI (SIMETRIS & TOMBOL SEJAJAR)
+   ========================================================================== */
+
+/* Mengaktifkan flexbox pada setiap kartu di dalam section categories */
+#categories .product {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Memastikan gambar logo kategori memiliki ukuran kotak yang seragam */
+#categories .product img {
+  width: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  object-fit: contain !important;
+  background-color: #f5f5f5 !important;
+  padding: 20px !important;
+  margin-bottom: 15px !important;
+  box-sizing: border-box !important;
+}
+
+/* Memaksa tombol "Lihat produk" mengunci posisinya di paling bawah kartu */
+#categories .btn-produk {
+  margin-top: auto !important;
+  display: block !important;
+  width: 100% !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+/* Hero Slider Styles */
+    .hero-slider {
+      position: relative;
+      width: 100%;
+      height: 450px; /* Tinggi banner */
+      overflow: hidden;
+      background: #000;
+    }
+
+    .slider-container {
+      width: 100%;
+      height: 100%;
+    }
+
+    .slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      transition: opacity 0.8s ease-in-out;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .slide.active {
+      opacity: 1;
+    }
+
+    /* Memastikan gambar memenuhi banner dan rapi */
+    .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; 
+      filter: brightness(50%); /* Membuat gambar agak gelap agar teks putih terbaca */
+    }
+
+    .slide-content {
+      position: absolute;
+      text-align: center;
+      color: #fff;
+      z-index: 2;
+      padding: 0 20px;
+    }
+
+    .slide-content h2 {
+      font-size: 3em;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+    }
+
+    .slide-content p {
+      font-size: 1.3em;
+      margin-bottom: 25px;
+    }
+
+    .shop-btn {
+      background: #fff;
+      color: #000;
+      padding: 12px 30px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .shop-btn:hover {
+      background: #006400;
+      color: #fff;
+    }
+
+    /* Tombol Panah Navigasi */
+    .prev-btn, .next-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      border: none;
+      padding: 15px;
+      cursor: pointer;
+      font-size: 18px;
+      border-radius: 50%;
+      z-index: 10;
+      transition: background 0.3s;
+    }
+
+    .prev-btn:hover, .next-btn:hover {
+      background: #006400;
+    }
+
+    .prev-btn { left: 20px; }
+    .next-btn { right: 20px; }
+
+
+
+    

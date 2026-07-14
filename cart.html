@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keranjang - Equilatera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Equilatera</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="produk.html">Produk</a></li>
+        <li><a href="kategori.html">Kategori</a></li>
+        <li><a href="cart.html">Keranjang</a></li>
+        <li><a href="#" id="nav-login" onclick="openLoginModal(event)">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+  <!-- Keranjang Section -->
+  <main>
+    <section class="cart">
+      <h2>Keranjang Belanja</h2>
+      <ul id="cart-items"></ul>
+      <p id="total"></p>
+      <button class="checkout-btn" onclick="checkout()">Checkout</button>
+    </section>
+  </main>
+
+
+  <!-- Script -->
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", renderCart);
+  </script>
+</body>
+</html>
